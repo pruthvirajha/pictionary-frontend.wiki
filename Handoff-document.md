@@ -1,0 +1,1 @@
+September 8th - Continue to from why App constructor is getting called twice.
