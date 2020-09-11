@@ -1,7 +1,8 @@
 Welcome to the pictionary-frontend wiki!
 
+**<u>Handoff Document</u>**
 
-### React Strict Mode
+**10 Sep, 2020**
 1. React strict mode is what causing the lifecycle methods to be executed twice.(Example: constructor, componentDidMount, etc)
 2. This would happen only in development mode.
 3. It is a good practice to keep methods as idempotent in lifecycle methods. 
